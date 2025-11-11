@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To Do App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="stats-container">
+      <div class="detail">
+        <h1>To Do App</h1>
+        <p>Keep it up!</p>
+      </div>
+      <div class="stats-number">
+        <p id="number">0 / 0</p>
+      </div>
+    </div>
+
+    <form id="taskForm">
+      <input type="text" id="taskInput" placeholder="Write your task" />
+      <button id="newtask" type="submit">+</button>
+    </form>
+
+    <ul id="task-list"></ul>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
